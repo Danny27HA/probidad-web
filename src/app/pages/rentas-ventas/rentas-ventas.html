@@ -1,0 +1,88 @@
+<section class="rental-page">
+  <section class="rental-hero">
+    <div class="rental-hero__texture"></div>
+
+    <div class="rental-hero__container">
+      <div class="rental-hero__content">
+        <h1>{{ site.rentalSalesPage.title }}</h1>
+        <p>
+          {{ site.rentalSalesPage.description }}
+        </p>
+      </div>
+
+      <div class="rental-hero__visual glass-card">
+        <img src="/logos/probidad-logo.png" alt="PROBIDAD logo" />
+      </div>
+    </div>
+  </section>
+
+  <section class="rental-intro">
+    <div class="section-heading">
+      <span class="section-badge">Propuesta comercial</span>
+      <h2>Renta y Venta</h2>
+      <p>
+        Tenemos la opcion de renta o venta de equipo médico especializado, con una propuesta comercial clara y transparente que se adapta a tus necesidades.
+      </p>
+    </div>
+  </section>
+
+  <section class="options-section">
+    <div class="options-grid">
+      <article class="option-card glass-card" *ngFor="let item of site.rentalOptions">
+        <div class="option-card__line"></div>
+
+        <h3>{{ item.title }}</h3>
+        <p class="option-card__description">
+          {{ item.description }}
+        </p>
+
+        <div class="option-card__points">
+          <div class="option-card__point" *ngFor="let point of asStringArray(item.points)">
+            <span class="option-card__dot"></span>
+            <p>{{ point }}</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="benefits-section">
+    <div class="benefits-section__panel glass-card">
+      <div class="section-heading section-heading--left">
+        <h2>Propuesta de trabajo</h2>
+        <p>
+          Atendemos cada procedimiento con organización, equipo especializado y personal calificado, brindando soluciones confiables para médicos, clínicas y hospitales.
+        </p>
+      </div>
+
+      <div class="benefits-grid">
+        <article class="benefit-card" *ngFor="let item of site.rentalSalesBenefits">
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.description }}</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="rental-banner">
+    <div class="rental-banner__container">
+      <div class="rental-banner__content">
+        <span class="section-badge section-badge--dark">Cotización</span>
+        <h2>Solicita información para renta o compra según tu necesidad</h2>
+        <p>
+          Podemos dirigir la atención comercial hacia la opción que mejor se
+          adapte a lo que buscas, con una presentación clara y profesional.
+        </p>
+
+        <a
+          class="btn btn-primary"
+          [href]="whatsappUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Solicitar información
+        </a>
+      </div>
+    </div>
+  </section>
+</section>

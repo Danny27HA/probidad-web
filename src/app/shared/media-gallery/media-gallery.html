@@ -1,0 +1,26 @@
+<section class="media-gallery">
+  <div class="media-gallery__grid">
+    <article class="media-card" *ngFor="let item of items">
+      <div class="media-card__visual">
+        <img
+          *ngIf="item.type === 'image'"
+          [src]="item.src"
+          [alt]="item.title"
+        />
+
+        <video
+          *ngIf="item.type === 'video'"
+          [src]="item.src"
+          muted
+          controls
+          playsinline
+        ></video>
+      </div>
+
+      <div class="media-card__content">
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.description }}</p>
+      </div>
+    </article>
+  </div>
+</section>

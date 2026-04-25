@@ -1,0 +1,38 @@
+<section class="media-carousel" *ngIf="currentItem as item">
+  <div class="media-carousel__visual">
+    <img
+      *ngIf="item.type === 'image'"
+      [src]="item.src"
+      [alt]="item.title"
+    />
+
+    <video
+      *ngIf="item.type === 'video'"
+      [src]="item.src"
+      controls
+      playsinline
+    ></video>
+
+    <button class="media-carousel__btn media-carousel__btn--prev" type="button" (click)="prev()">
+      ‹
+    </button>
+
+    <button class="media-carousel__btn media-carousel__btn--next" type="button" (click)="next()">
+      ›
+    </button>
+  </div>
+
+  <div class="media-carousel__content">
+    <h3>{{ item.title }}</h3>
+    <p>{{ item.description }}</p>
+
+    <div class="media-carousel__dots">
+      <button
+        *ngFor="let dot of items; let i = index"
+        type="button"
+        [class.active]="i === currentIndex"
+        (click)="goTo(i)"
+      ></button>
+    </div>
+  </div>
+</section>

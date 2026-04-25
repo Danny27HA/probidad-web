@@ -1,0 +1,92 @@
+:host {
+  display: block;
+}
+
+.footer {
+  position: relative;
+  margin-top: 90px;
+  overflow: hidden;
+  background:
+    linear-gradient(rgba(10, 10, 10, 0.92), rgba(10, 10, 10, 0.92)),
+    url('/logos/probidad-lobo.png') center/cover no-repeat;
+  color: #ffffff;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.footer__texture {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(169, 215, 226, 0.1), transparent 24%),
+    radial-gradient(circle at 80% 30%, rgba(242, 13, 90, 0.1), transparent 20%);
+  pointer-events: none;
+}
+
+.footer__container {
+  position: relative;
+  z-index: 1;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 72px 24px 40px;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 36px;
+}
+
+.footer__brand img {
+  width: 160px;
+  margin-bottom: 18px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 18px;
+  padding: 10px;
+}
+
+.footer__brand p {
+  max-width: 420px;
+  line-height: 1.9;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.footer__links,
+.footer__contact {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer__links h4,
+.footer__contact h4 {
+  margin: 0 0 10px;
+  font-size: 1.05rem;
+  color: #ffffff;
+}
+
+.footer__links a,
+.footer__contact a {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.78);
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.footer__links a:hover,
+.footer__contact a:hover {
+  color: #ffffff;
+  transform: translateX(3px);
+}
+
+.footer__bottom {
+  position: relative;
+  z-index: 1;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  text-align: center;
+  padding: 18px 24px;
+  color: rgba(255, 255, 255, 0.64);
+  font-size: 0.92rem;
+}
+
+@media (max-width: 900px) {
+  .footer__container {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}

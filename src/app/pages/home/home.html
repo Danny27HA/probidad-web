@@ -1,0 +1,128 @@
+<section class="home-page">
+  <section class="hero">
+    <div class="hero__texture"></div>
+
+    <div class="hero__container">
+      <div class="hero__content" appRevealOnScroll>
+        <span class="section-badge">{{ site.hero.badge }}</span>
+
+        <h1>{{ site.hero.title }}</h1>
+
+        <p class="hero__description">
+          {{ site.hero.description }}
+        </p>
+
+        <div class="hero__actions">
+          <a
+            class="btn btn-primary"
+            [href]="whatsappUrl"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Solicitar información
+          </a>
+
+          <a class="btn btn-secondary" routerLink="/especialidades">
+            Ver especialidades
+          </a>
+        </div>
+
+        <div class="hero__highlights">
+          <div class="hero__highlight" *ngFor="let item of site.highlights">
+            <span class="hero__dot"></span>
+            <p>{{ item }}</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__visual glass-card reveal-delay-1" appRevealOnScroll>
+        <img
+          src="/logos/probidad-logo.png"
+          alt="PROBIDAD logo"
+          class="hero__logo"
+        />
+      </div>
+    </div>
+  </section>
+
+  <section class="media-section">
+  <div class="section-heading" appRevealOnScroll>
+    <span class="section-badge">Mini Galería</span>
+    <h2>Equipo, procedimientos y compromiso profesional</h2>
+    <p>
+      Una muestra visual del trabajo, el equipo médico y la atención en procedimientos programados.
+    </p>
+  </div>
+
+  <div class="media-section__content" appRevealOnScroll>
+    <app-media-gallery [items]="site.media.gallery"></app-media-gallery>
+  </div>
+</section>
+
+  <section class="premium-grid-section">
+    <div class="section-heading section-heading--left">
+      <span class="section-badge">Especialidades destacadas</span>
+      <h2>Atención enfocada en áreas clave</h2>
+      <p>
+        Presentamos algunas de las áreas principales donde PROBIDAD ofrece
+        soluciones y seguimiento comercial.
+      </p>
+    </div>
+
+    <div class="premium-grid">
+      <article class="premium-card glass-card" *ngFor="let item of site.specialties" appRevealOnScroll>
+        <div class="premium-card__top-line"></div>
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.description }}</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="trust-section">
+    <div class="trust-section__panel glass-card" appRevealOnScroll>
+      <div class="section-heading section-heading--left">
+        <span class="section-badge">Valor PROBIDAD</span>
+        <h2>Presencia seria, limpia y profesional</h2>
+        <p>
+          En PROBIDAD siempre se buscarpa transmitir confianza, orden, especialización y atención
+          desde el primer vistazo.
+        </p>
+      </div>
+
+      <div class="trust-grid">
+        <article class="trust-card" *ngFor="let item of site.trust">
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.description }}</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="cta-section__container" appRevealOnScroll>
+      <div class="cta-section__content">
+        <span class="section-badge section-badge--dark">Contacto directo</span>
+        <h2>Cotiza con nosotros</h2>
+        <p>
+          Si te interesa información sobre renta, venta o disponibilidad de
+          equipo médico, puedes mandar mensaje directo por whatsapp o ver nuestros otros medios de contacto.
+        </p>
+
+        <div class="hero__actions">
+          <a
+            class="btn btn-primary"
+            [href]="whatsappUrl"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ir a WhatsApp
+          </a>
+
+          <a class="btn btn-secondary btn-secondary--light" routerLink="/contacto">
+            Página de contacto
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</section>

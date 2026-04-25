@@ -1,0 +1,82 @@
+<section class="specialties-page">
+  <section class="specialties-hero">
+    <div class="specialties-hero__texture"></div>
+
+    <div class="specialties-hero__container">
+      <div class="specialties-hero__content">
+        <h1>{{ site.specialtiesPage.title }}</h1>
+        <p>
+          {{ site.specialtiesPage.description }}
+        </p>
+      </div>
+
+      <div class="specialties-hero__visual glass-card">
+        <img src="/logos/probidad-logo.png" alt="PROBIDAD logo" />
+      </div>
+    </div>
+  </section>
+
+  <section class="specialties-intro">
+    <div class="section-heading">
+      <h2>Catálogo de atención</h2>
+      <p>
+        Nuestras principales especialidades con algunos de sus procedimientos.
+      </p>
+    </div>
+  </section>
+
+  <section class="catalog-section">
+    <div class="catalog-grid">
+      <article class="catalog-card glass-card" *ngFor="let item of site.specialtiesCatalog">
+        <div class="catalog-card__line"></div>
+
+        <h3>{{ item.title }}</h3>
+        <p class="catalog-card__description">
+          {{ item.description }}
+        </p>
+
+        <div class="catalog-card__points">
+          <div class="catalog-card__point" *ngFor="let point of asStringArray(item.points)">
+            <span class="catalog-card__dot"></span>
+            <p>{{ point }}</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+<section class="procedure-carousel-section">
+  <div class="section-heading">
+    <h2>Material visual</h2>
+    <p>
+      Se muestran algunas imagenes y videos de procedimientos y equipo profesional con la experiencia de PROBIDAD.
+    </p>
+  </div>
+
+  <div class="procedure-carousel-section__content">
+    <app-media-carousel [items]="site.media.carousel"></app-media-carousel>
+  </div>
+</section>
+
+  <section class="specialties-banner">
+    <div class="specialties-banner__container">
+      <div class="specialties-banner__content">
+        <span class="section-badge section-badge--dark">Atención personalizada</span>
+        <h2>Solicita información según el área que necesites</h2>
+        <p>
+          Podemos dirigir la comunicación y la cotización hacia la especialidad
+          médica que te interese, manteniendo una imagen clara y profesional.
+        </p>
+
+        <a
+          class="btn btn-primary"
+          [href]="whatsappUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Solicitar información
+        </a>
+      </div>
+    </div>
+  </section>
+</section>

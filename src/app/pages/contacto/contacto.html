@@ -1,0 +1,107 @@
+<section class="contact-page">
+  <section class="contact-hero">
+    <div class="contact-hero__texture"></div>
+
+    <div class="contact-hero__container">
+      <div class="contact-hero__content">
+        <span class="section-badge">{{ site.contactPage.badge }}</span>
+        <h1>{{ site.contactPage.title }}</h1>
+        <p>
+          {{ site.contactPage.description }}
+        </p>
+      </div>
+
+      <div class="contact-hero__visual glass-card">
+        <img src="/logos/probidad-logo.png" alt="PROBIDAD logo" />
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-intro">
+    <div class="section-heading">
+      <span class="section-badge">Canales disponibles</span>
+      <h2>Medios De Contacto</h2>
+    </div>
+  </section>
+
+  <section class="contact-cards-section">
+    <div class="contact-cards-grid">
+      <article class="contact-card glass-card">
+        <div class="contact-card__line"></div>
+        <h3>{{ site.contactCards[0].title }}</h3>
+        <p>{{ site.contactCards[0].description }}</p>
+        <a
+          class="btn btn-primary"
+          [href]="whatsappUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {{ site.contactCards[0].label }}
+        </a>
+      </article>
+
+      <article class="contact-card glass-card">
+        <div class="contact-card__line"></div>
+        <h3>{{ site.contactCards[1].title }}</h3>
+        <p>{{ site.contactCards[1].description }}</p>
+        <a
+          class="btn btn-secondary"
+          [href]="site.contact.facebookUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {{ site.contactCards[1].label }}
+        </a>
+      </article>
+
+      <article class="contact-card glass-card">
+        <div class="contact-card__line"></div>
+        <h3>{{ site.contactCards[2].title }}</h3>
+        <p>{{ site.contactCards[2].description }}</p>
+        <a
+          class="btn btn-secondary"
+          [href]="emailUrl"
+        >
+          {{ site.contactCards[2].label }}
+        </a>
+      </article>
+    </div>
+  </section>
+
+  <section class="contact-benefits">
+    <div class="contact-benefits__panel glass-card">
+      <div class="section-heading section-heading--left">
+        <span class="section-badge">Beneficios</span>
+        <h2>Beneficios PRO</h2>
+        <p>
+          Conoce las ventajas de elegir PROBIDAD como tu proveedor de equipos médicos, con atención personalizada, soluciones confiables y un equipo humano calificado para cada especialidad médica.
+        </p>
+      </div>
+
+      <div class="benefits-grid">
+        <article class="benefit-card" *ngFor="let item of site.contactBenefits">
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.description }}</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-banner">
+    <div class="contact-banner__container">
+      <div class="contact-banner__content">
+        <span class="section-badge section-badge--dark">PROBIDAD</span>
+        <h2>Solicita información sobre renta o venta de equipo médico</h2>
+
+        <a
+          class="btn btn-primary"
+          [href]="whatsappUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Ir a WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+</section>

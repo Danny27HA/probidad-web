@@ -1,0 +1,69 @@
+<section class="about-page">
+  <section class="about-hero">
+    <div class="about-hero__texture"></div>
+
+    <div class="about-hero__container">
+      <div class="about-hero__content">
+        <br> 
+        <br>
+        <br>
+        <br>
+        <br>
+        <h1>{{ site.about.title }}</h1>
+        <br> 
+        <br>
+        <br>
+        <p>
+          {{ site.about.description }}
+        </p>
+      </div>
+
+      <div class="about-hero__visual glass-card">
+        <img src="/logos/probidad-logo.png" alt="PROBIDAD logo" />
+      </div>
+    </div>
+  </section>
+
+  <section class="about-values">
+    <div class="section-heading section-heading--left">
+      <span class="section-badge">Nuestros valores</span>
+      <h2>Lo que queremos proyectar en cada interacción</h2>
+    </div>
+
+    <div class="values-grid">
+      <article class="value-card glass-card" *ngFor="let item of site.aboutValues">
+        <div class="value-card__line"></div>
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.description }}</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="about-stats">
+    <div class="about-stats__panel glass-card">
+      <div class="section-heading section-heading--left">
+        <h2>TODOS SOMOS PROBIDAD</h2>
+      </div>
+
+      <div class="stats-grid">
+        <article class="stat-card" *ngFor="let item of site.aboutStats">
+          <h3>{{ item.number }}</h3>
+          <p>{{ item.label }}</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-banner">
+    <div class="about-banner__container">
+      <div class="about-banner__content">
+        <span class="section-badge section-badge--dark">PROBIDAD</span>
+        <h2>Presencia PROfesional para un sector que exige confianza</h2>
+        <p>
+          Nuestro objetivo es presentar una marca que conecte con médicos,
+          especialistas, hospitales y clínicas a través de un excelente servicio y confianza.
+        </p>
+      </div>
+    </div>
+  </section>
+</section>
