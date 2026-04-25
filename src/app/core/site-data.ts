@@ -7,7 +7,7 @@ export const SITE_DATA = {
   contact: {
     whatsappNumber: '522201188587',
     whatsappMessage:
-      'Hola, me gustaría solicitar información sobre los servicios integrales en mínima invasión de PROBIDAD.',
+      'Hola, me gustaría solicitar información sobre los servicios que ofrece PROBIDAD.',
     facebookUrl: 'https://www.facebook.com/share/1DUTzMKFJu/',
     email: 'probidadcotizaciones@outlook.com',
   },
